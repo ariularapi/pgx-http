@@ -1,0 +1,4 @@
+comment = 'pgx extension'
+default_version = '0.1.0'
+module_pathname = '$libdir/pgx'
+relocatable = true
